@@ -13,7 +13,7 @@
         "php": "^8.2",
         "ext-dom": "*",
         "typo3/cms-core": "^13.4 || ^14.0",
-        "b13/aim": "^0.1",
+        "b13/aim": "^0.2",
         "symfony/console": "^7.0",
         "symfony/dom-crawler": "^7.0",
         "symfony/css-selector": "^7.0",
